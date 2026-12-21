@@ -1,0 +1,33 @@
+{
+ "n": 3625,
+ "name": "Rivers & Watersheds Route Planner",
+ "function": "plans a route over river reaches from your own distance and pace: moving time, stops and overall pace (no external map or navigation)",
+ "palette": "#60a5fa",
+ "layout": "pilltop",
+ "port": 36250,
+ "defaults": [
+  35.0,
+  6.0,
+  3.0,
+  10.0
+ ],
+ "result": [
+  6.33,
+  5.83,
+  0.5,
+  10.86
+ ],
+ "inputs": [
+  "Distance (km, your number)",
+  "Moving speed (km/h)",
+  "Stops",
+  "Minutes per stop"
+ ],
+ "outputs": [
+  "Total time (hours)",
+  "Moving time (hours)",
+  "Stop time (hours)",
+  "Overall pace (min/km)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M30 10 #60a5fa58 34 24 52 52 74 #60a5fa74 91 66 102 88 110\" fill=\"none\" stroke=\"#60a5fa\" stroke-width=\"11\" stroke-linecap=\"round\"/><path d=\"M84 22 #60a5fa70 40 62 48 52 56\" fill=\"none\" stroke=\"#60a5fa\" stroke-width=\"6\" opacity=\".65\"/></svg>"
+}
